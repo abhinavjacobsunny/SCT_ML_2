@@ -104,7 +104,7 @@ python src/kmeans\_clustering.py
 
 \## Author
 
-Angel Joseph
+Abhinav Jacob Sunny
 
 
 
